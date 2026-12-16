@@ -8,7 +8,7 @@
 Hackathons: **INT20H 2026 — 11th of 84 teams** · **NASA Space Apps Challenge 2026 — team lead**
 
 [![Email](https://img.shields.io/badge/Email-max1234btc%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:max1234btc@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maksym_Syvoplias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-syvoplias-3a09073a0)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maksym_Syvoplias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-syvoplias)
 
 </div>
 
