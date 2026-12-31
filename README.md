@@ -81,7 +81,7 @@ Hackathons: **INT20H 2026 — 11th of 84 teams** · **NASA Space Apps Challenge 
 ![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
 ![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?style=flat-square)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
+![MapLibre](https://img.shields.io/badge/MapLibre_GL-396CB2?style=flat-square&logo=maplibre&logoColor=white)
 </details>
 
 ---
