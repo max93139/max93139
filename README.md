@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Maksym 👋
+# Hi,  I'm Maksym 👋
 
 ### Full-Stack Developer · TypeScript · NestJS · React
 
